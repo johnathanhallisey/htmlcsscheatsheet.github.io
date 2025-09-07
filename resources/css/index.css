@@ -1,0 +1,72 @@
+/* Fonts */
+@font-face {
+    font-display: swap;
+    font-family: 'Bangers';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/bangers-v24-latin-regular.woff2') format('woff2');
+}
+
+@font-face {
+    font-display: swap;
+    font-family: 'Gudea';
+    font-style: normal;
+    font-weight: 400;
+    src: url('../fonts/gudea-v15-latin-regular.woff2') format('woff2');
+}
+
+/* General Styles */
+body {
+    background-color: #0b0e0c;
+    color: #f0e6d6;
+}
+
+h1 {
+    text-align: center;
+    font-family: 'Bangers', cursive;
+    font-size: 4em;
+    margin-bottom: 0;
+}
+
+h2 {
+    text-align: center;
+    font-family: 'Bangers', cursive;
+    font-size: 2.5em;
+    margin-top: 0;
+}
+
+/* Subtitle and Author Styles */
+.jj-subtitle {
+    text-align: center;
+    font-family: 'Gudea', sans-serif;
+    font-size: 1.5em;
+    margin-top: 0;
+}
+
+.jj-author {
+    text-align: center;
+    font-family: 'Gudea', sans-serif;
+    font-size: 1em;
+    margin-top: 0;
+    margin-bottom: 1em;
+    font-style: italic;
+}
+
+/* Table Styles */
+table {
+    width: 80%;
+    margin: 0 auto;
+    border-collapse: collapse;
+    font-family: 'Gudea', sans-serif;
+}
+
+th, td {
+    border: 1px solid #c9a66b;
+    padding: 8px;
+    text-align: left;
+}
+
+th {
+    background-color: #1c3b2a;
+    color: #9ba89a;
+}
